@@ -4,7 +4,7 @@
 
 一个独立于 WorkBuddy 运行的 Windows 桌面悬浮窗：把对话里的想法、实验、结论与纠偏按「项目名」分档存档，随时置顶查看。配合 WorkBuddy 的 `/cabin` 按需技能，由 WorkBuddy 在每轮实质结论完成后自动写入。
 
-> 它不是 WorkBuddy 插件，也不依赖插件按钮或 Hook：悬浮窗是独立 exe，数据落在本地 JSON。
+> WorkBuddy5.13.2体验版没有像DeepSeekHarness一样的插件生态，所以这个悬浮窗是独立 exe，数据落在本地 JSON，悬浮窗内容在对话中的实时更新则依靠一个关联的Skill /cabin 实现，打开“项目驾驶舱”应用后在对话中输入/cabin即可使用。
 
 ## 中文
 
