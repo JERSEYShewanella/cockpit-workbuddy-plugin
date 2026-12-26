@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+build/
+dist/
+*.exe
+*.zip
+_recovery/
+archives/
+last_write.json
+.venv/
+.DS_Store
